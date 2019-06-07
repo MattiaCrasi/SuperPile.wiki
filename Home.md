@@ -21,10 +21,10 @@ ___
 
 ## A faire
  - Réaliser une classe SuperPile qui travaille avec des entiers et propose les opérations suivantes :
-  - Empiler(int) : ajoute un entier qui vient se mettre au sommet de la Pile
-  - Depiler()	 : renvoie l'entier au sommet de la Pile, et le retire de la Pile
-  - Sommet()	 : renvoie l'entier au sommet de la Pile (ne modifie pas la Pile)
-  - SousSommet() : renvoie l'entier qui se trouve une case en dessous du sommet (ne modifie pas la Pile)
- - Il faut une interface en français comme décrite ci-dessus (bien mieux que ces "pop()" "push()" "top()", …)
- - Il faut que la SuperPile soit unique et qu'il ne soit pas possible d'en instancier plus d'une
- - L’instance de SuperPile doit pouvoir émettre un signal quand on Depile le dernier élément. Pour cela, il faut le rendre Observable 
+   - Empiler(int) : ajoute un entier qui vient se mettre au sommet de la Pile
+   - Depiler()	 : renvoie l'entier au sommet de la Pile, et le retire de la Pile
+   - Sommet()	 : renvoie l'entier au sommet de la Pile (ne modifie pas la Pile)
+   - SousSommet() : renvoie l'entier qui se trouve une case en dessous du sommet (ne modifie pas la Pile)
+  - Il faut une interface en français comme décrite ci-dessus (bien mieux que ces "pop()" "push()" "top()", …)
+  - Il faut que la SuperPile soit unique et qu'il ne soit pas possible d'en instancier plus d'une
+  - L’instance de SuperPile doit pouvoir émettre un signal quand on Depile le dernier élément. Pour cela, il faut le rendre Observable 
